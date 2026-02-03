@@ -1,29 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Drinking Game</title>
-</head>
-<link rel="stylesheet" href="styles.css">
-<body>
-  <button id="addBtn">Add Player</button>
-  <button id="resetBtn">Reset</button>
-  
-  <br><br><br>
-  <div id="gameContainer">
-    <label id="player">player1</label> <br>
-    <label id="action">Roll the Dice</label> <br>
-    <label id="result">0</label>
-    <br><br><br>
-    <div id="btnContainer">
-      <button id="diceBtn" class="btns"> Roll the Dice</button>
-      <button id="nextBtn" class="btns">Next</button>
-    </div><br><br><br>
-  </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drinking Card Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <button id="addBtn">Add Player</button>
+    <button id="resetBtn">Reset Game</button>
 
-  <!-- TO-DO: How many shots did everyone take? -->
+    <br /><br /><br />
 
-  <script src="drinkingGame.js"></script>
-</body>
+    <div id="gameContainer">
+      <label id="player">Player 1</label> <br />
+      <label id="action">Choose a Card</label> <br />
+      <div id="result" class="result-container"></div>
+
+      <br /><br /><br />
+
+      <div id="cardsContainer">
+        <!-- Cards will be generated here by JavaScript -->
+      </div>
+
+      <br /><br /><br />
+
+      <div id="btnContainer">
+        <button id="newRoundBtn" class="btns">New Round</button>
+        <button id="nextBtn" class="btns">Next Player</button>
+      </div>
+    </div>
+
+    <script src="drinkingGame.js"></script>
+  </body>
 </html>
+<!-- TO-DO: How many shots did everyone take? -->
